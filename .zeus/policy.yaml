@@ -1,0 +1,5 @@
+# The project's policy: what agents may do without asking. Settings write it; a pull request that
+# changes it waits for a person in the Inbox, and a change pushed any other way is put back.
+mode: auto
+network:
+    only_listed_hosts: false
